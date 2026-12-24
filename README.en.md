@@ -1,36 +1,9 @@
 # jfif-300dpi-photo-checker
 
-#### Description
-证件照 JPEG 魔数验真、JFIF APP0 300DPI 无损写入与 <=60KB 二分压缩开源通用脚本（Python / JavaScript）
+Open-source MIT utilities (Python & zero-dependency browser/Node JS) for ID photo JPEG magic-byte verification (catching fake renamed `.png`/`.webp`), lossless 18-byte JFIF 1.02 APP0 300 DPI header patching, and binary-search `<= 60 KB` compression.
 
-#### Software Architecture
-Software architecture description
-
-#### Installation
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### Instructions
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### Contribution
-
-1.  Fork the repository
-2.  Create Feat_xxx branch
-3.  Commit your code
-4.  Create Pull Request
-
-
-#### Gitee Feature
-
-1.  You can use Readme\_XXX.md to support different languages, such as Readme\_en.md, Readme\_zh.md
-2.  Gitee blog [blog.gitee.com](https://blog.gitee.com)
-3.  Explore open source project [https://gitee.com/explore](https://gitee.com/explore)
-4.  The most valuable open source project [GVP](https://gitee.com/gvp)
-5.  The manual of Gitee [https://gitee.com/help](https://gitee.com/help)
-6.  The most popular members  [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+- Python CLI & module: `python/jfif_dpi_packer.py`
+- Browser / Node zero-dependency module: `js/jfifDpiPatcher.mjs`
+- Self-test & 100-photo benchmark: `tests/run_self_test.py` (`100/100 PASS`, `5.1 ms/photo`)
+- Companion public spec dataset: [china-school-id-photo-specs](https://gitee.com/xuejipaizhao/china-school-id-photo-specs)
+- Browser zero-upload practice reference: [phkai.cn/web/photo-check/](https://phkai.cn/web/photo-check/)
