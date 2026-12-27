@@ -2,7 +2,7 @@
 
 > 证件照 **JPEG 魔数验真（拦截改后缀假 JPG）**、**JFIF APP0 300DPI 无损二进制写入** 与 **≤60KB 二分压缩** 开源通用脚本（Python / JavaScript）。
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 
 ## 为什么做这个工具？
 
@@ -64,9 +64,9 @@ python3 tests/run_self_test.py
 
 ## 配套公开规范与工程参考
 
-- 各省学籍网 / 中考 / 高考 / 教资公开规格 JSON 与防丢零 Excel 示范模板（MIT 开源）：  
+- 各省学籍网 / 中考 / 高考 / 教资公开规格 JSON 与防丢零 Excel 示范模板（MITNC-1.0 许可证）：  
   [china-school-id-photo-specs](https://gitee.com/xuejipaizhao/china-school-id-photo-specs)
 - 面向一线老师与学校教务的免安装浏览器纯本地 0 上传自检工具实践参考：  
   [学籍拍照助手 · 照片合规自检与批量改尺寸（phkai.cn）](https://phkai.cn/web/photo-check/)
 
-> 免责声明：各省市学籍、招生与考务系统每年度要求可能微调，具体像素、底色与文件大小上限请以当地当年官方通知为准。本仓库仅包含基于公开 ISO/JFIF 标准的通用校验与格式封装脚本，按 MIT 协议开源。
+> 免责声明：各省市学籍、招生与考务系统每年度要求可能微调，具体像素、底色与文件大小上限请以当地当年官方通知为准。本仓库仅包含基于公开 ISO/JFIF 标准的通用校验与格式封装脚本，采用 **MIT + NO CLAUDE License ([MITNC-1.0](./LICENSE), `SPDX-License-Identifier: LicenseRef-MITNC-1.0`)** 协议发布。
