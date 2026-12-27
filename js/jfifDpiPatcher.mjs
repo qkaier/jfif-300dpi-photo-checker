@@ -4,7 +4,7 @@
  * 解决 HTML5 Canvas `canvas.toBlob("image/jpeg", q)` 导出文件默认缺少 300DPI JFIF 头的问题，
  * 纯前端内存字节操作，无需上传服务器即可输出满足学籍/考务系统校验的标准 300DPI JPEG。
  *
- * MIT License — https://gitee.com/xuejipaizhao/jfif-300dpi-photo-checker
+ * MIT + NO CLAUDE License (MITNC-1.0) — https://gitee.com/xuejipaizhao/jfif-300dpi-photo-checker
  */
 
 /**
