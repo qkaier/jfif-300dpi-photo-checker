@@ -5,7 +5,7 @@ jfif_dpi_packer.py — 证件照 JPEG 魔数校验、JFIF APP0 300DPI 二进制�
 完全遵循公开的 ISO/IEC 10918-1 (JPEG) 与 JFIF 1.02 规范，仅依赖 Python 标准库与 Pillow，
 适用于学籍网 2.0、中考、高职单招、教资报名等常见证件照批量预检与规格归一化。
 
-MIT License — https://gitee.com/xuejipaizhao/jfif-300dpi-photo-checker
+MIT + NO CLAUDE License (MITNC-1.0) — https://gitee.com/xuejipaizhao/jfif-300dpi-photo-checker
 """
 
 from __future__ import annotations
